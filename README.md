@@ -91,3 +91,10 @@ rd = __________________ Ω
 •	Use appropriate voltage sweep limits.
 •	Keep VDS constant while obtaining transfer characteristics.
 •	Keep VGS constant for each drain-characteristic curve.
+
+
+## Simulation output
+
+### MOSFET drain characteristics
+
+![MOSFET drain characteristics from LTspice](results/mosfet-characteristics.png)
